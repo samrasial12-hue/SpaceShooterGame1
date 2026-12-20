@@ -1,0 +1,65 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SpaceShooterGame1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{965C4E37-A381-4B73-B12D-4BB9014136B0}|SpaceShooterGame1\\SpaceShooterGame1.csproj|d:\\spaceshootergame1\\spaceshootergame1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{965C4E37-A381-4B73-B12D-4BB9014136B0}|SpaceShooterGame1\\SpaceShooterGame1.csproj|solutionrelative:spaceshootergame1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|SpaceShooterGame1||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{965C4E37-A381-4B73-B12D-4BB9014136B0}|SpaceShooterGame1\\SpaceShooterGame1.csproj|D:\\SpaceShooterGame1\\spaceshootergame1\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{965C4E37-A381-4B73-B12D-4BB9014136B0}|SpaceShooterGame1\\SpaceShooterGame1.csproj|solutionrelative:spaceshootergame1\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\SpaceShooterGame1\\SpaceShooterGame1\\Form1.cs",
+              "RelativeDocumentMoniker": "SpaceShooterGame1\\Form1.cs",
+              "ToolTip": "D:\\SpaceShooterGame1\\SpaceShooterGame1\\Form1.cs [Design]",
+              "RelativeToolTip": "SpaceShooterGame1\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T18:41:46.151Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SpaceShooterGame1",
+              "DocumentMoniker": "D:\\SpaceShooterGame1\\SpaceShooterGame1\\SpaceShooterGame1.csproj",
+              "RelativeDocumentMoniker": "SpaceShooterGame1\\SpaceShooterGame1.csproj",
+              "ToolTip": "D:\\SpaceShooterGame1\\SpaceShooterGame1\\SpaceShooterGame1.csproj",
+              "RelativeToolTip": "SpaceShooterGame1\\SpaceShooterGame1.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-19T20:00:03.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "D:\\SpaceShooterGame1\\SpaceShooterGame1\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "SpaceShooterGame1\\Properties\\Resources.resx",
+              "ToolTip": "D:\\SpaceShooterGame1\\SpaceShooterGame1\\Properties\\Resources.resx",
+              "RelativeToolTip": "SpaceShooterGame1\\Properties\\Resources.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-12-18T13:36:12.083Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
